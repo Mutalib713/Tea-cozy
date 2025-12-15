@@ -1,0 +1,103 @@
+
+ *{ margin:0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body{
+  color: seashell;
+  background-color: black;
+  font-size: 22px;
+  font-family: Helvetica;
+  opacity: 0.9;
+ 
+}
+header{
+  position: fixed;
+  top:0;
+  height: 69px;
+  border: 1px solid seashell;
+  width: 100vw;
+  display: flex;
+  justify-content: space-between;
+  background-color: black;
+}
+#logo{
+  height:100px;
+  width:100px;
+}
+a{
+  padding: 10px;
+  color: white;
+}
+main{
+  padding:0 30px;
+}
+#mission{
+  margin-top:70px;
+  height: 700px;
+   display: flex;
+  align-items:center; 
+  flex-flow:column nowrap;
+  justify-content: center; 
+  background-image:url("https://content.codecademy.com/courses/freelance-1/unit-4/img-mission-background.jpg")
+
+}
+h2,
+ h4{
+  text-align: center;
+}
+#mission div{
+  width:1200px;
+  background-color:black
+}
+#tea{
+width:1000px;
+}
+#tea div{
+  text-align:center;
+  line-height:2.5;
+}
+img figure{
+width:100px;
+height: 200px;
+}
+#teamenu{
+  display:flex;
+  flex-flow: row wrap;
+  gap: 30px
+}
+#locations{
+   height:700px;
+  background-image: url("https://content.codecademy.com/courses/freelance-1/unit-4/img-locations-background.jpg") 
+}
+address{
+width: 300px;
+background-color: black;
+border: 1px solid black;
+min-height: 200px;
+text-align: center;
+line-height: 2.5;
+}
+#address{
+  display: flex;
+  flex-direction: row;
+  justify-content:space-around;
+  gap: 40px;
+  align-items: stretch;
+}
+address:last-child {
+  border: 2px double red;
+}
+#locations h2{
+  text-align: center;
+  padding-bottom: 15px;
+  padding-top: 40px;
+}
+#contact{
+  text-align: center;
+  line-height: 2.5;
+  height:200px;
+}
+footer{
+  padding: 20px;
+}
